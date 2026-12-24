@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingere Sewing Collective Vendor Directory</title>
+<style>
+  /* Everything is scoped under #cdp so this block can also be pasted into a Squarespace Code Block. */
+  #cdp { --cdp-accent: #2f6f5e; --cdp-ink: #1d2523; --cdp-muted: #5d6b67; --cdp-line: #dfe5e3; --cdp-card: #ffffff; --cdp-bg: #f6f8f7;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--cdp-ink); background: var(--cdp-bg);
+         padding: 24px; border-radius: 12px; max-width: 1100px; margin: 0 auto; box-sizing: border-box; }
+  #cdp *, #cdp *::before, #cdp *::after { box-sizing: border-box; }
+  #cdp h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  #cdp .cdp-sub { color: var(--cdp-muted); margin: 0 0 18px; font-size: .95rem; }
+  #cdp .cdp-tools { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+  #cdp input, #cdp select { font: inherit; padding: 9px 12px; border: 1px solid var(--cdp-line); border-radius: 8px; background: #fff; color: inherit; }
+  #cdp input { flex: 1 1 240px; }
+  #cdp select { flex: 0 1 220px; }
+  #cdp .cdp-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-height: 36px; margin: 0 0 12px; }
+  #cdp .cdp-count { color: var(--cdp-muted); font-size: .9rem; margin: 0; }
+  #cdp .cdp-status button { font-size: .9rem; padding: 5px 12px; }
+  #cdp .cdp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  #cdp .cdp-card { background: var(--cdp-card); border: 1px solid var(--cdp-line); border-radius: 10px; padding: 16px; }
+  #cdp .cdp-logo { display: block; max-width: 100%; height: auto; margin: 12px auto 0; }
+  #cdp .cdp-card h2 { font-size: 1.1rem; margin: 0 0 6px; color: var(--cdp-accent); }
+  #cdp .cdp-tag { display: inline-block; font-size: .78rem; background: #e6f0ed; color: var(--cdp-accent); padding: 2px 8px; border-radius: 999px; margin-bottom: 8px; }
+  #cdp dl { margin: 0; }
+  #cdp dt { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--cdp-muted); margin-top: 8px; }
+  #cdp dd { margin: 2px 0 0; white-space: pre-line; overflow-wrap: anywhere; }
+  #cdp a { color: var(--cdp-accent); }
+  #cdp .cdp-msg { padding: 24px; text-align: center; color: var(--cdp-muted); }
+  #cdp .cdp-browse { margin: 0 0 16px; }
+  #cdp .cdp-browse h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--cdp-muted); margin: 12px 0 6px; }
+  #cdp .cdp-links { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+  #cdp .cdp-links button { padding: 5px 11px; border: 1px solid var(--cdp-line); border-radius: 999px; background: #fff; font-size: .9rem; }
+  #cdp .cdp-links button:hover { border-color: var(--cdp-accent); }
+  #cdp .cdp-links button[aria-pressed="true"] { background: var(--cdp-accent); border-color: var(--cdp-accent); color: #fff; }
+  #cdp .cdp-links small { opacity: .7; margin-left: 3px; }
+  #cdp button { font: inherit; padding: 9px 14px; border: 1px solid var(--cdp-line); border-radius: 8px; background: #fff; color: var(--cdp-accent); cursor: pointer; }
+  #cdp button[hidden] { display: none; }
+  #cdp a.cdp-tag { text-decoration: none; margin-right: 4px; }
+  #cdp a.cdp-tag:hover { text-decoration: underline; }
+  #cdp .cdp-foot { margin-top: 18px; font-size: .8rem; color: var(--cdp-muted); }
+</style>
+</head>
+<body>
+
+<div id="cdp">
+  <h1 id="cdp-title">Lingere Sewing Collective Vendor Directory</h1>
+  <p class="cdp-sub" id="cdp-sub"></p>
+  <nav class="cdp-browse" id="cdp-browse" aria-label="Browse"></nav>
+  <div class="cdp-tools" id="cdp-tools">
+    <input id="cdp-q" type="search" placeholder="Search..." aria-label="Search">
+  </div>
+  <div class="cdp-status">
+    <p class="cdp-count" id="cdp-count"></p>
+    <button type="button" id="cdp-clear" hidden>Clear filters</button>
+  </div>
+  <div class="cdp-grid" id="cdp-grid"><div class="cdp-msg">Loading...</div></div>
+  <p class="cdp-foot" id="cdp-foot"></p>
+</div>
+
+<script>
+(function () {
+  // ===================== SETTINGS (edit these) =====================
+  var CONFIG = {
+    // Folder with data.json, categories.json and neighborhoods.json. "data/" works when this page is served
+    // from the same GitHub Pages site. For Squarespace use the full URL,
+    // e.g. "https://YOUR-USER.github.io/community-data-page/data/"
+    dataFolder: 'data/',
+    title: 'Lingere Sewing Collective Vendor Directory',
+    subtitle: '',
+    // Column (form question) shown as each card's heading, by its exact question text. Empty = first column.
+    titleField: 'Name',
+    // Column with a link to a logo image, shown at the bottom of the card (never as text). Google Drive links work
+    // when the file is shared with "Anyone with the link". No link, or an image that won't load = no logo.
+    logoField: 'Logo URL',
+    // Column with the entry's website, shown as a link without the "http://" or "https://" and "www.".
+    websiteField: 'Website',
+    // Browse lists + dropdown filters. "file" is the list the build makes (data/<file>.json);
+    // "param" is the name used in links, e.g. #region=asia&tag=patterns,blog
+    // "match" is what several selected buttons in one group mean: 'all' (default) = entries with every
+    // selected value; 'any' = entries with at least one (for groups where an entry has only one value).
+    // Different groups always narrow each other.
+    groups: [
+      // { file: 'categories', param: 'category', heading: 'Browse by category' },
+      { file: 'region', param: 'region', heading: 'Browse by region', match: 'any' },
+      { file: 'tags', param: 'tag', heading: 'Browse by tag', match: 'all' }
+    ],
+    // Columns to hide on the page (exact question text). They are still in data.json, so keep private data
+    // out of the published sheet tab instead (see README).
+    hideFields: []
+  };
+  // ================================================================
+
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  // Escape first, then turn plain http(s) links and e-mail addresses into links.
+  var linkify = function (s) {
+    return esc(s)
+      .replace(/\bhttps?:\/\/[^\s<]+[^\s<.,;:!?)\]'"]/g, function (u) { return '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + u + '</a>'; })
+      .replace(/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/g, function (m) { return '<a href="mailto:' + m + '">' + m + '</a>'; });
+  };
+  // Website: link to the full address, but leave the protocol and "www." out of the text.
+  var websiteLink = function (s) {
+    if (!/^https?:\/\/\S+$/i.test(s)) return linkify(s);
+    return '<a href="' + esc(s) + '" target="_blank" rel="noopener noreferrer">' + esc(s.replace(/^https?:\/\/(www\.)?/i, '')) + '</a>';
+  };
+  var getJSON = function (name) {
+    return fetch(CONFIG.dataFolder + name + '.json', { cache: 'no-cache' })
+      .then(function (res) { if (!res.ok) throw new Error(name + '.json: HTTP ' + res.status); return res.json(); });
+  };
+
+  $('cdp-title').textContent = CONFIG.title;
+  $('cdp-sub').textContent = CONFIG.subtitle;
+
+  // Address to use in <img> for a logo link, or '' if there is none. Google Drive share links open a viewer page,
+  // so they are turned into Drive's image address.
+  function logoSrc(link) {
+    link = String(link || '').trim();
+    if (!/^https?:\/\//i.test(link)) return '';
+    var m = /^https?:\/\/(?:drive|docs)\.google\.com\/(?:.*[?&]id=|.*\/d\/)([\w-]+)/i.exec(link);
+    return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w600' : link;
+  }
+  var badLogos = {}; // image addresses that failed to load, so they aren't tried again
+
+  var data = null, titleKey = null, logoKey = null, shown = [], groups = [];
+  // groups[i] = { param, heading, field, key, items: [{name, slug, count}], bySlug, match, buttons, sel: [selected slugs] }
+
+  // A cell may hold several comma-separated values. Keep in step with splitValues in scripts/build-data.mjs.
+  function splitValues(text) {
+    return String(text || '').split(',').map(function (s) { return s.trim(); })
+      .filter(function (s, i, all) { return s && all.indexOf(s) === i; });
+  }
+
+  // Does entry r pass the selected values (slugs) of group g? Nothing selected = everything passes.
+  function passes(r, g, slugs) {
+    if (!slugs.length) return true;
+    var v = splitValues(r[g.key]);
+    var has = function (slug) { return v.indexOf(g.bySlug[slug].name) !== -1; };
+    return g.match === 'any' ? slugs.some(has) : slugs.every(has);
+  }
+  function matches(r, skip) {
+    return groups.every(function (g) { return g === skip || passes(r, g, g.sel); });
+  }
+
+  // Link for one value of one group: shows only that value (other filters cleared).
+  function href(g, slug) { return '#' + g.param + '=' + encodeURIComponent(slug); }
+
+  // State lives in the URL hash so links can be shared and Back works.
+  function readHash() {
+    var p = {};
+    location.hash.replace(/^#/, '').split('&').forEach(function (kv) {
+      var i = kv.indexOf('=');
+      if (i > 0) p[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1));
+    });
+    groups.forEach(function (g) {
+      g.sel = (p[g.param] || '').split(',').filter(function (s, i, all) { return g.bySlug[s] && all.indexOf(s) === i; });
+    });
+  }
+  function writeHash() {
+    var h = groups.filter(function (g) { return g.sel.length; })
+      .map(function (g) { return g.param + '=' + g.sel.map(encodeURIComponent).join(','); }).join('&');
+    history.pushState(null, '', h ? '#' + h : location.pathname + location.search);
+  }
+
+  function render() {
+    var q = $('cdp-q').value.trim().toLowerCase();
+    var found = data.rows.filter(function (r) {
+      if (!q) return true;
+      return shown.some(function (f) { return String(r[f.key] || '').toLowerCase().indexOf(q) !== -1; });
+    });
+
+    var rows = found.filter(function (r) { return matches(r); });
+
+    // Browse buttons: highlight the selected ones. Each count is the number of entries with that value
+    // that fit the search and the other selections (0 when there are none).
+    groups.forEach(function (g) {
+      var pool = found.filter(function (r) { return matches(r, g); });
+      g.buttons.forEach(function (b) {
+        var slug = b.getAttribute('data-slug');
+        var want = g.match === 'any' ? [slug] : g.sel.concat(slug);
+        b.setAttribute('aria-pressed', g.sel.indexOf(slug) !== -1 ? 'true' : 'false');
+        b.querySelector('small').textContent = pool.filter(function (r) { return passes(r, g, want); }).length;
+      });
+    });
+    /* Dropdown filters are turned off. To bring them back, uncomment this block and the one marked
+       "One dropdown per group" below.
+    // Dropdowns: each one counts entries that match the OTHER filters, so you can narrow step by step
+    // (e.g. pick a neighborhood, then see which categories exist there).
+    groups.forEach(function (g) {
+      var n = {};
+      data.rows.forEach(function (r) { if (matches(r, g)) splitValues(r[g.key]).forEach(function (v) { n[v] = (n[v] || 0) + 1; }); });
+      var total = data.rows.filter(function (r) { return matches(r, g); }).length;
+      g.select.innerHTML = '<option value="">Any ' + esc(g.field.toLowerCase()) + ' (' + total + ')</option>' +
+        g.items.map(function (it) {
+          var c = n[it.name] || 0;
+          return '<option value="' + esc(it.slug) + '"' + (c || it.slug === g.sel[0] ? '' : ' disabled') + '>' +
+            esc(it.name) + ' (' + c + ')</option>';
+        }).join('');
+      g.select.value = g.sel[0] || '';
+    });
+    */
+
+    var active = groups.filter(function (g) { return g.sel.length; });
+    $('cdp-clear').hidden = !active.length && !q;
+    $('cdp-count').textContent = rows.length + ' of ' + data.rows.length + ' entries' +
+      (active.length ? ' · ' + active.map(function (g) { 
+        return g.field + ': ' + g.sel.map(function (s) { return g.bySlug[s].name; }).join(g.match === 'any' ? ' or ' : ' + ');
+      }).join(' · ') : '');
+
+    if (!rows.length) { $('cdp-grid').innerHTML = '<div class="cdp-msg">Nothing matches your filters.</div>'; return; }
+    var gkeys = groups.map(function (g) { return g.key; });
+    $('cdp-grid').innerHTML = rows.map(function (r) {
+      var logo = logoKey ? logoSrc(r[logoKey]) : '';
+      var h = '<article class="cdp-card"><h2>' + esc(r[titleKey] || '(untitled)') + '</h2>';
+      groups.forEach(function (g) {
+        splitValues(r[g.key]).forEach(function (v) {
+          var it = g.byName[v];
+          if (it) h += '<a class="cdp-tag" href="' + href(g, it.slug) + '" title="Show all: ' + esc(it.name) + '">' + esc(it.name) + '</a>';
+        });
+      });
+      h += '<dl>';
+      shown.forEach(function (f) {
+        if (f.key === titleKey || gkeys.indexOf(f.key) !== -1 || !r[f.key]) return;
+        h += '<dt>' + esc(f.label) + '</dt><dd>' + (f.label.toLowerCase() === CONFIG.websiteField.toLowerCase() ? websiteLink : linkify)(r[f.key]) + '</dd>';
+      });
+      return h + '</dl>' +
+        (logo && !badLogos[logo] ? '<img class="cdp-logo" src="' + esc(logo) + '" alt="" loading="lazy">' : '') +
+        '</article>';
+    }).join('');
+  }
+
+  // A missing list file just leaves that group out; the rest of the page still works.
+  var lists = CONFIG.groups.map(function (c) {
+    return getJSON(c.file).then(function (l) { return { c: c, l: l }; }, function (e) { console.warn(e.message); return null; });
+  });
+
+  Promise.all([getJSON('data')].concat(lists))
+    .then(function (res) {
+      data = res[0];
+      var hide = CONFIG.hideFields.map(function (s) { return s.toLowerCase(); });
+      var lf = CONFIG.logoField && data.fields.filter(function (f) { return f.label.toLowerCase() === CONFIG.logoField.toLowerCase(); })[0];
+      logoKey = lf ? lf.key : null;
+      shown = data.fields.filter(function (f) { return f.key !== logoKey && hide.indexOf(f.label.toLowerCase()) === -1; });
+      var t = CONFIG.titleField && data.fields.filter(function (f) { return f.label.toLowerCase() === CONFIG.titleField.toLowerCase(); })[0];
+      titleKey = t ? t.key : (shown[0] && shown[0].key);
+
+      var browse = '';
+      res.slice(1).filter(Boolean).forEach(function (x) {
+        var g = { param: x.c.param, heading: x.c.heading || x.l.field, field: x.l.field, key: x.l.key, items: x.l.items,
+                  bySlug: {}, byName: {}, match: x.c.match === 'any' ? 'any' : 'all', sel: [] };
+        g.items.forEach(function (it) { g.bySlug[it.slug] = it; g.byName[it.name] = it; });
+        groups.push(g);
+        browse += '<h3>' + esc(g.heading) + '</h3><ul class="cdp-links">' + g.items.map(function (it) {
+          return '<li><button type="button" aria-pressed="false" data-param="' + esc(g.param) + '" data-slug="' + esc(it.slug) + '">' +
+            esc(it.name) + '<small>' + it.count + '</small></button></li>';
+        }).join('') + '</ul>';
+      });
+      $('cdp-browse').innerHTML = browse;
+
+      groups.forEach(function (g) {
+        g.buttons = [].slice.call($('cdp-browse').querySelectorAll('button[data-param="' + g.param + '"]'));
+        // Each click switches that value on or off; the other selections stay.
+        g.buttons.forEach(function (b) {
+          b.addEventListener('click', function () {
+            var slug = b.getAttribute('data-slug'), i = g.sel.indexOf(slug);
+            if (i === -1) g.sel.push(slug); else g.sel.splice(i, 1);
+            writeHash();
+            render();
+          });
+        });
+        /* One dropdown per group, after the search box (turned off, see render).
+        g.select = document.createElement('select');
+        g.select.setAttribute('aria-label', 'Filter by ' + g.field);
+        $('cdp-tools').appendChild(g.select);
+        g.select.addEventListener('change', function () { g.sel = g.select.value ? [g.select.value] : []; writeHash(); render(); });
+        */
+      });
+
+      if (data.updated) $('cdp-foot').textContent = 'Last updated ' + new Date(data.updated).toLocaleString();
+      $('cdp-q').addEventListener('input', render);
+      $('cdp-clear').addEventListener('click', function () { $('cdp-q').value = ''; groups.forEach(function (g) { g.sel = []; }); writeHash(); render(); });
+      // Card tags and Back/Forward change the hash. Only card tags scroll back up to the start of the results.
+      window.addEventListener('hashchange', function () { readHash(); render(); });
+      // Take out logos that can't be loaded ("error" doesn't bubble, so listen in the capture phase).
+      $('cdp-grid').addEventListener('error', function (e) {
+        if (e.target.className !== 'cdp-logo') return;
+        badLogos[e.target.getAttribute('src')] = true;
+        e.target.remove();
+      }, true);
+      $('cdp-grid').addEventListener('click', function (e) {
+        if (e.target.closest('a.cdp-tag')) $('cdp-count').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      readHash();
+      render();
+    })
+    .catch(function (e) {
+      console.log(e);
+      $('cdp-grid').innerHTML = '<div class="cdp-msg">Could not load the data (' + esc(e.message) + ').</div>';
+    });
+})();
+</script>
+</body>
+</html>
