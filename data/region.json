@@ -1,0 +1,43 @@
+{
+  "updated": "2026-12-24T05:34:02.527Z",
+  "field": "Region",
+  "key": "region",
+  "count": 7,
+  "items": [
+    {
+      "name": "Asia",
+      "slug": "asia",
+      "count": 1
+    },
+    {
+      "name": "Australia and New Zealand",
+      "slug": "australia-and-new-zealand",
+      "count": 1
+    },
+    {
+      "name": "Canada (North America)",
+      "slug": "canada-north-america",
+      "count": 7
+    },
+    {
+      "name": "EU (Europe)",
+      "slug": "eu-europe",
+      "count": 5
+    },
+    {
+      "name": "EU (UK)",
+      "slug": "eu-uk",
+      "count": 1
+    },
+    {
+      "name": "UK (Europe)",
+      "slug": "uk-europe",
+      "count": 5
+    },
+    {
+      "name": "USA (North America)",
+      "slug": "usa-north-america",
+      "count": 7
+    }
+  ]
+}

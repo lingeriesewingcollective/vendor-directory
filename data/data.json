@@ -1,0 +1,248 @@
+{
+  "updated": "2026-12-24T05:34:02.522Z",
+  "count": 27,
+  "fields": [
+    {
+      "key": "business_name",
+      "label": "Business Name"
+    },
+    {
+      "key": "description",
+      "label": "Description"
+    },
+    {
+      "key": "website",
+      "label": "Website"
+    },
+    {
+      "key": "region",
+      "label": "Region"
+    },
+    {
+      "key": "tags",
+      "label": "Tags"
+    },
+    {
+      "key": "logo_url",
+      "label": "Logo URL"
+    }
+  ],
+  "rows": [
+    {
+      "business_name": "B,Wear",
+      "description": "This Swedish family-run shop is known for its colorful lace, fabrics, elastics, and bra-making kits. It offers paper and PDF patterns, supplies for lingerie, swimwear, activewear, and corsetry, plus in-person classes and fitting help.",
+      "website": "http://www.bwear.se",
+      "region": "EU (Europe)",
+      "tags": "Supplies, Patterns, Live Classes In-Person, Instagram, Facebook",
+      "logo_url": ""
+    },
+    {
+      "business_name": "Beverly Johnson Designs",
+      "description": "Known as the Fairy Bra Mother, Beverly offers bra-making patterns, books, tutorials, and online and in-person classes. Her teaching covers construction, fit, support, and drafting, from the London masterclass to her Professional Bra-making Legacy Program.",
+      "website": "http://www.beverly-johnson.ca",
+      "region": "Canada (North America)",
+      "tags": "On Demand Classes (online), Live Classes Online, Live Classes In-Person, Blog, Youtube, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1uAu2BcYDDi2p6TT86y2f8Ssdpr1llOI1"
+    },
+    {
+      "business_name": "Bra Builders",
+      "description": "Bra Builders is known for hand-dyed fabrics and elastics, coordinating lingerie kits, and its Kit of the Month Club. The online shop also carries lace, mesh, findings, and select patterns, and partners with educators on programs such as bra-fitting clinics.",
+      "website": "http://www.brabuilders.com",
+      "region": "USA (North America)",
+      "tags": "Supplies, Patterns, Live Classes Online, Blog, Youtube, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1hko5NDOqFeUM1MxY1G9LAkn2rZfdparX"
+    },
+    {
+      "business_name": "BravoBella, LLC",
+      "description": "",
+      "website": "http://www.bravobellabras.com",
+      "region": "USA (North America)",
+      "tags": "Patterns, On Demand Classes (online), Live Classes Online, Live Classes In-Person, Youtube, Instagram",
+      "logo_url": "https://drive.google.com/open?id=1xwxH3acxznOFVAxhYVJaSGDpouB0Kba3"
+    },
+    {
+      "business_name": "Emerald Erin Inc",
+      "description": "Emerald Erin is known for the Black Beauty Bra and Jordy Bralette PDF patterns, along with coordinating lingerie kits. The shop also carries lace, bra tulle, underwires, and findings, and shares free tutorials such as bikini adaptations.",
+      "website": "http://www.emeralderin.com",
+      "region": "Canada (North America)",
+      "tags": "Supplies, Patterns, Blog, Youtube, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1UBOsoB6TBbOAtL6e_ZxzE0rE-ZQdhXdx"
+    },
+    {
+      "business_name": "Hugs for Your Jugs",
+      "description": "Hugs for Your Jugs is known for its technical approach to fuller-bust fit and the Orion wireless bra pattern, available in bands 26–44 and cups DD–K. The site offers digital drafting tools, detailed alteration guides, and one-on-one video fitting help for any bra pattern.",
+      "website": "https://hugsforyourjugs.com/",
+      "region": "UK (Europe)",
+      "tags": "Patterns, On Demand Classes (online), Blog",
+      "logo_url": ""
+    },
+    {
+      "business_name": "Imperfectly Perfect by Fauve & Asmaa",
+      "description": "This Welsh business is known for its Desert Rose plunge bra and matching knickers patterns. It also offers garment patterns, lingerie kits and supplies, and in-person workshops and sewing socials.",
+      "website": "https://www.imperfectlyperfectfna.com",
+      "region": "UK (Europe)",
+      "tags": "Supplies, Patterns, Live Classes In-Person, Instagram",
+      "logo_url": "https://drive.google.com/open?id=17Hz6xll0Y4tDhPYU-fcbofO8xpntH_O9"
+    },
+    {
+      "business_name": "Janna-Marie Designs",
+      "description": "This Hamilton, Ontario studio specializes in custom bras and one-on-one lessons in bra making, fitting, and alterations. It also offers custom garments and tailoring, with new client bookings paused until mid-2027 according to the original bio.",
+      "website": "https://jannamariedesigns.com/",
+      "region": "Canada (North America)",
+      "tags": "Live Classes Online, Live Classes In-Person, Custom Bra Maker, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1oVQDtkHbrrcj1YJshz5rLi_t_m2T9ZG6"
+    },
+    {
+      "business_name": "LilypaDesigns",
+      "description": "LilypaDesigns is known for fit-focused wired and wireless bra patterns, especially for fuller busts and smaller bands. It offers kits, lingerie sewing supplies, self-paced courses, a live online Bra Fit Masterclass, and in-person workshops, plus custom bras and pattern drafting when appointments are available.",
+      "website": "http://www.lilypadesigns.com",
+      "region": "USA (North America)",
+      "tags": "Supplies, Patterns, On Demand Classes (online), Live Classes Online, Live Classes In-Person, Blog, Youtube, Instagram, Facebook",
+      "logo_url": ""
+    },
+    {
+      "business_name": "Madalynne Intimates",
+      "description": "Madalynne Intimates is known for DIY lingerie kits, collaborations with Simplicity, and Maddie Kulig’s book Sew Lingerie. It offers paper and PDF patterns, sewing supplies, online classes, private lessons, workshops, and destination retreats.",
+      "website": "http://www.madalynne.com",
+      "region": "USA (North America)",
+      "tags": "Supplies, Patterns, On Demand Classes (online), Live Classes In-Person, Custom Bra Maker, Youtube, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1us94UrFxG_K_pWrMFxpJY9vsm7bb6gtT"
+    },
+    {
+      "business_name": "Merckwaerdigh",
+      "description": "This independent Dutch studio is known for lingerie and swimwear patterns, including options for larger cups. It offers PDF and printed patterns, e-book courses in bra drafting and lingerie design, and free resources such as a bra-fitting checklist.",
+      "website": "https://payhip.com/merckwaerdigh",
+      "region": "EU (Europe)",
+      "tags": "Patterns, Blog, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1sZ8P4lXzIMLDMvkVmuBeDT3P-RQ3OrrQ"
+    },
+    {
+      "business_name": "Nellie Joans",
+      "description": "This New Zealand shop is known for colorful lingerie kits, including beginner, limited-edition, and customizable options. It also carries fabrics, underwires, findings, and independent paper patterns and offers beginner bra-making e-books and tutorials.",
+      "website": "http://www.nelliejoans.co.nz",
+      "region": "Australia and New Zealand",
+      "tags": "Supplies, Patterns, Live Classes In-Person, Youtube, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=1A9j25-RFIVPeSumpY7WUmthjcZIymlKN"
+    },
+    {
+      "business_name": "Primrose Dawn",
+      "description": "Primrose Dawn makes practical PDF patterns for wired and wireless bras, bralettes, underwear, and sleepwear across a wide size range. Its post-mastectomy options include the Annika Wireless Bra with a breast form pocket or flat cup.",
+      "website": "http://www.primrosedawn.com",
+      "region": "USA (North America)",
+      "tags": "Patterns, Blog, Youtube",
+      "logo_url": "https://drive.google.com/open?id=1ryOQJm8qza-ZoYFF53L48Gy2fQG2eVbl"
+    },
+    {
+      "business_name": "Rubies Bras",
+      "description": "Rubies Bras is known for handcrafted made-to-measure bras and its online Sewing Academy. It offers virtual fittings, bra-making and drafting classes, private mentorship, and kits and patterns including the wireless Sahaara and wired plunge Rani.",
+      "website": "http://rubiesbras.com",
+      "region": "Canada (North America)",
+      "tags": "Supplies, Patterns, On Demand Classes (online), Live Classes Online, Live Classes In-Person, Custom Bra Maker, Blog, Youtube, Instagram, Facebook",
+      "logo_url": "https://drive.google.com/open?id=19__FPqVk-uczzV_j1H7Lef4ZAaB8hOy8"
+    },
+    {
+      "business_name": "SassyCut",
+      "description": "SassyCut generates made-to-measure bra sewing patterns from individual measurements. Its signature Calliope is a full-coverage underwired bra designed for fuller busts, available as a printable PDF or projector file, and the site offers free underwire guides.",
+      "website": "https://www.sassycut.com",
+      "region": "Asia",
+      "tags": "Patterns, Blog, Youtube, Instagram, Facebook, Threads",
+      "logo_url": "https://drive.google.com/open?id=1FYmaxoDS_5HWG9glokZMYMpa-tykRD9J"
+    },
+    {
+      "business_name": "Seamesewsupplies",
+      "description": "This UK shop is known for build-your-own bra kits and a selection of deadstock lingerie fabrics. It also stocks lace, elastics, underwires, findings, and printed patterns, and shares a list of lingerie pattern designers on its blog.",
+      "website": "http://www.seamesewsupplies.co.uk",
+      "region": "UK (Europe)",
+      "tags": "Supplies, Instagram",
+      "logo_url": "https://drive.google.com/open?id=1JGA9XvyNi4SQ4uj2gVY5mOh7n3wgfk_k"
+    },
+    {
+      "business_name": "Sew and Learn with Liz Thompson",
+      "description": "Liz teaches lingerie sewing through approachable projects, with past offerings including a recorded Sahaara bra workshop, live underwear sew-alongs, and a Zoom support group. Her blog shares free checklists and sewing tips.",
+      "website": "https://www.instagram.com/sewquiltlearnwithliz?igsh=MjV6dzhvNGxueTYy&utm_source=qr",
+      "region": "Canada (North America)",
+      "tags": "Live Classes In-Person, Instagram, Facebook, Monthly Zoom Lingerie Support group.",
+      "logo_url": "https://drive.google.com/open?id=1EqHzXu_t1oLo_Rd4O5GSaFFQWWjAbgGk"
+    },
+    {
+      "business_name": "Sew Busty",
+      "description": "Sew Busty is known for helping people with fuller busts sew clothing and bras that fit. It offers original garment patterns, full bust adjustment tutorials, a beginner bra-making guide, and a crowdsourced directory of fuller-bust pattern designers.",
+      "website": "http://Sewbusty.com",
+      "region": "USA (North America)",
+      "tags": "Supplies, Patterns, Blog, Instagram, Facebook",
+      "logo_url": ""
+    },
+    {
+      "business_name": "Sew Projects",
+      "description": "Sew Projects is known for the vintage-inspired Willow Soft Cup Bra and Moontide Period Pants patterns. The UK brand offers PDF patterns, lingerie sewing supplies, online classes, and pattern development and fit services for sewing businesses.",
+      "website": "http://sew-projects.com",
+      "region": "UK (Europe)",
+      "tags": "Supplies, Patterns, On Demand Classes (online), Blog, Youtube, Instagram",
+      "logo_url": "https://drive.google.com/open?id=1l66NXh8NFoepVsg9E21WRmmhdYVtUXCM"
+    },
+    {
+      "business_name": "Sofía Luzón Atelier",
+      "description": "The Atelier specializes in lingerie, corsetry, and swimwear design and development, offering digital drafting, grading, 3D prototypes, and technical specifications for brands. Sofía also offers self-paced CLO3D courses and personalized online lessons in lingerie drafting.",
+      "website": "https://atelier.sofia-luzon.com/",
+      "region": "EU (Europe)",
+      "tags": "Patterns, On Demand Classes (online), Live Classes Online, Youtube",
+      "logo_url": "https://drive.google.com/open?id=1EsqQ4lMuAayOXpu_hVuqTKELvuv75zEF"
+    },
+    {
+      "business_name": "Stephies lingerie LLC",
+      "description": "This Seattle studio makes custom bras, bralettes, and matching intimates, including mastectomy bralette sets. It is known for handpicked deadstock lace and coordinating trims, and also sells limited-edition kits, fabrics, underwires, and lingerie patterns.",
+      "website": "http://Www.stephieslingerie.com",
+      "region": "USA (North America)",
+      "tags": "Supplies, Patterns, Custom Bra Maker",
+      "logo_url": "https://drive.google.com/open?id=1bixpIOiKM1EJLIyIWUDgyRmNBiJHrWXR"
+    },
+    {
+      "business_name": "Studio Costura",
+      "description": "Studio Costura is a Madrid-based sewing studio known for beginner-friendly PDF lingerie patterns, including the Hanna and Mara bralettes, and their step-by-step sew-alongs. It offers bra-making kits, self-paced lingerie and swimwear courses, and small-group sewing classes and workshops.",
+      "website": "http://studiocostura.com",
+      "region": "EU (Europe)",
+      "tags": "Supplies, Patterns, On Demand Classes (online), Live Classes In-Person, Blog, Instagram",
+      "logo_url": "https://drive.google.com/open?id=1bTGDXKL7BsS-8n1BiXm7b7Xw5wgx5O0s"
+    },
+    {
+      "business_name": "Suzanne's Lingerie Supplies",
+      "description": "This Dutch shop is known for its extensive embroidered tulle lace collection and colorful lingerie kits. Suzanne sells fabrics, elastics, and hardware and assembles custom kits, often hand-dyeing materials to match the lace.",
+      "website": "http://www.suzanneslingeriesupplies.com",
+      "region": "EU (Europe)",
+      "tags": "Supplies, Instagram",
+      "logo_url": "https://drive.google.com/open?id=19hYar9e0AuSUgx6E9bmxSh-LNQJ7Mx0X"
+    },
+    {
+      "business_name": "Temperance Swimwear & Intimates",
+      "description": "Diane Harold teaches hands-on bra making, including Beverley Johnson’s two-day London Bra Masterclass. Her instruction uses sample bras to help students choose a starting size and covers practical construction and fit adjustments.",
+      "website": "https://www.instagram.com/temperance.swimwear.intimates/",
+      "region": "Canada (North America)",
+      "tags": "Supplies, Live Classes In-Person, Custom Bra Maker, Instagram, Facebook",
+      "logo_url": ""
+    },
+    {
+      "business_name": "THE LINGERIE FORMULA",
+      "description": "The Lingerie Formula offers bra-making supplies, PDF lingerie patterns, and sewing tips. It is also known for Bone to Sew, its annual October challenge inviting makers to experiment with Halloween-inspired lingerie.",
+      "website": "https://thelingerieformula.com",
+      "region": "Canada (North America)",
+      "tags": "Supplies, Patterns, Blog, Instagram",
+      "logo_url": "https://drive.google.com/open?id=1ukO8ooclSRdWNzmsseCNtIT4p5BOfx5K"
+    },
+    {
+      "business_name": "Van Jonsson Designs",
+      "description": "",
+      "website": "https://vanjonssondesign.com/new-page-65",
+      "region": "EU (UK)",
+      "tags": "",
+      "logo_url": ""
+    },
+    {
+      "business_name": "Wishanger Lingerie",
+      "description": "",
+      "website": "https://www.wishangerbespoke.com",
+      "region": "UK (Europe)",
+      "tags": "Supplies, Live Classes In-Person, Custom Bra Maker, Instagram",
+      "logo_url": "https://drive.google.com/open?id=1crS0zxyIyLbit31789Wa5k4gvVFLzUvj"
+    }
+  ]
+}
