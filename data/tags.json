@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:34:02.526Z",
+  "updated": "2026-12-24T21:03:24.655Z",
   "field": "Tags",
   "key": "tags",
   "count": 12,
@@ -7,7 +7,7 @@
     {
       "name": "Blog",
       "slug": "blog",
-      "count": 13
+      "count": 15
     },
     {
       "name": "Custom Bra Maker",
@@ -17,22 +17,22 @@
     {
       "name": "Facebook",
       "slug": "facebook",
-      "count": 14
+      "count": 16
     },
     {
       "name": "Instagram",
       "slug": "instagram",
-      "count": 22
+      "count": 24
     },
     {
       "name": "Live Classes In-Person",
       "slug": "live-classes-in-person",
-      "count": 13
+      "count": 15
     },
     {
       "name": "Live Classes Online",
       "slug": "live-classes-online",
-      "count": 7
+      "count": 9
     },
     {
       "name": "Monthly Zoom Lingerie Support group.",
@@ -42,17 +42,17 @@
     {
       "name": "On Demand Classes (online)",
       "slug": "on-demand-classes-online",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Patterns",
       "slug": "patterns",
-      "count": 19
+      "count": 21
     },
     {
       "name": "Supplies",
       "slug": "supplies",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Threads",
@@ -62,7 +62,7 @@
     {
       "name": "Youtube",
       "slug": "youtube",
-      "count": 12
+      "count": 13
     }
   ]
 }

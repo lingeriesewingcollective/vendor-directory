@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T20:01:55.124Z",
-  "count": 27,
+  "updated": "2026-12-24T21:03:24.652Z",
+  "count": 28,
   "fields": [
     {
       "key": "business_name",
@@ -129,7 +129,7 @@
       "description": "Porcelynne is known for its wide selection of underwires and mix-and-match bra patterns like Eve Classic and Ariel. The shop offers lingerie fabrics, lace, elastics, hardware, and kits, plus the Bare Essentials: Bras book and companion drafting course.",
       "website": "https://porcelynne.com/",
       "region": "USA (North America)",
-      "tags": "",
+      "tags": "Supplies, Patterns, On Demand Classes (online), Live Classes Online, Live Classes In-Person, Blog, Youtube, Instagram, Facebook",
       "logo_url": "https://images.squarespace-cdn.com/content/699ee835941b3506aba281a1/316ea05e-e19a-41e2-ba89-9c1be471ce63/rectanglelogo+%281%29.png?content-type=image%2Fpng"
     },
     {
@@ -235,6 +235,14 @@
       "region": "Canada (North America)",
       "tags": "Supplies, Patterns, Blog, Instagram",
       "logo_url": "https://images.squarespace-cdn.com/content/699ee835941b3506aba281a1/c7f007f4-7fbd-4817-b044-b844926fc387/TLF+Logo+-+Siena+Calarco.png?content-type=image%2Fpng"
+    },
+    {
+      "business_name": "Van Jonsson Designs",
+      "description": "Van Jonsson Design is known for making the technical side of lingerie design approachable through books, downloadable sewing patterns, and online courses on fit, drafting, and grading. Founder Laurie also offers resources and one-on-one guidance for people developing their own lingerie collections.",
+      "website": "https://vanjonssondesign.com/",
+      "region": "UK (Europe)",
+      "tags": "Patterns, On Demand Classes (online), Live Classes Online, Live Classes In-Person, Blog, Instagram, Facebook",
+      "logo_url": ""
     },
     {
       "business_name": "Wishanger Lingerie",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:01:55.127Z",
+  "updated": "2026-12-24T21:03:24.656Z",
   "field": "Region",
   "key": "region",
   "count": 6,
@@ -27,7 +27,7 @@
     {
       "name": "UK (Europe)",
       "slug": "uk-europe",
-      "count": 5
+      "count": 6
     },
     {
       "name": "USA (North America)",
