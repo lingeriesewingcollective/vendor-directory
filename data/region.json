@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T05:34:02.527Z",
+  "updated": "2026-12-24T05:41:29.281Z",
   "field": "Region",
   "key": "region",
-  "count": 7,
+  "count": 6,
   "items": [
     {
       "name": "Asia",
@@ -23,11 +23,6 @@
       "name": "EU (Europe)",
       "slug": "eu-europe",
       "count": 5
-    },
-    {
-      "name": "EU (UK)",
-      "slug": "eu-uk",
-      "count": 1
     },
     {
       "name": "UK (Europe)",
