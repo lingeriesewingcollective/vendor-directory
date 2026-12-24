@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:42:07.141Z",
-  "count": 26,
+  "updated": "2026-12-24T20:01:55.124Z",
+  "count": 27,
   "fields": [
     {
       "key": "business_name",
@@ -123,6 +123,14 @@
       "region": "Australia and New Zealand",
       "tags": "Supplies, Patterns, Live Classes In-Person, Youtube, Instagram, Facebook",
       "logo_url": "https://images.squarespace-cdn.com/content/699ee835941b3506aba281a1/9e5b7d7a-1b7c-4652-9ce9-e995d32fab39/NJ+logo+-+Helen+Cloke.png?content-type=image%2Fpng"
+    },
+    {
+      "business_name": "Porcelynne",
+      "description": "Porcelynne is known for its wide selection of underwires and mix-and-match bra patterns like Eve Classic and Ariel. The shop offers lingerie fabrics, lace, elastics, hardware, and kits, plus the Bare Essentials: Bras book and companion drafting course.",
+      "website": "https://porcelynne.com/",
+      "region": "USA (North America)",
+      "tags": "",
+      "logo_url": "https://images.squarespace-cdn.com/content/699ee835941b3506aba281a1/316ea05e-e19a-41e2-ba89-9c1be471ce63/rectanglelogo+%281%29.png?content-type=image%2Fpng"
     },
     {
       "business_name": "Primrose Dawn",
